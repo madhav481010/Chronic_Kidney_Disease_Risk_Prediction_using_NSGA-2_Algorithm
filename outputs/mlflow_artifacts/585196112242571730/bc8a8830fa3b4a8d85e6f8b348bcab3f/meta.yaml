@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/bc8a8830fa3b4a8d85e6f8b348bcab3f/artifacts
+end_time: 1766592962542
+entry_point_name: ''
+experiment_id: '585196112242571730'
+lifecycle_stage: active
+run_id: bc8a8830fa3b4a8d85e6f8b348bcab3f
+run_name: best_model_RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766592953492
+status: 3
+tags: []
+user_id: hp1

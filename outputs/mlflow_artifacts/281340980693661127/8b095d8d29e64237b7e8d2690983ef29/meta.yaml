@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/8b095d8d29e64237b7e8d2690983ef29/artifacts
+end_time: 1764190406519
+entry_point_name: ''
+experiment_id: '281340980693661127'
+lifecycle_stage: active
+run_id: 8b095d8d29e64237b7e8d2690983ef29
+run_name: train_XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764190403192
+status: 3
+tags: []
+user_id: hp1

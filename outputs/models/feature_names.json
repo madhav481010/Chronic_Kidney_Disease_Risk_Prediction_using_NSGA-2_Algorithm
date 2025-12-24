@@ -1,0 +1,1 @@
+{"features": ["bu", "sc", "sod", "hemo", "pcv", "rc", "egfr_proxy", "renal_score", "htn_no", "htn_yes", "dm_no", "dm_yes"], "best_model": "KNN", "metrics": {"accuracy": 0.96875, "precision": 1.0, "recall": 0.96, "f1_score": 0.9795918367346939, "roc_auc": 0.9949999999999999, "overfit_gap": 0.0012499999999999734, "inference_latency": 0.03702878952026367}}

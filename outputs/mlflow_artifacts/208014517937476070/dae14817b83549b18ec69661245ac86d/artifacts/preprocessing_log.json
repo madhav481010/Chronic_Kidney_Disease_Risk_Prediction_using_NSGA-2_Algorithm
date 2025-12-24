@@ -1,0 +1,5 @@
+{
+  "dataset_shape": "(110, 22)",
+  "train_shape": "(77, 36)",
+  "test_shape": "(33, 36)"
+}

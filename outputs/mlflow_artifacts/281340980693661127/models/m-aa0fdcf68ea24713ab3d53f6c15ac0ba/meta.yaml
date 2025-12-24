@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-aa0fdcf68ea24713ab3d53f6c15ac0ba/artifacts
+creation_timestamp: 1764190394351
+experiment_id: '281340980693661127'
+last_updated_timestamp: 1764190397265
+model_id: m-aa0fdcf68ea24713ab3d53f6c15ac0ba
+model_type: null
+name: KNN
+source_run_id: 928fc915de024ca2a0a5d2245a5a76da
+status: 2
+status_message: null

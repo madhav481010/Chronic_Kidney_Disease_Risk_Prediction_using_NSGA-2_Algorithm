@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/507307094255335036/models/m-f4845d04aa69429f8f03a5603f07ad9d/artifacts
+creation_timestamp: 1766599228556
+experiment_id: '507307094255335036'
+last_updated_timestamp: 1766599233376
+model_id: m-f4845d04aa69429f8f03a5603f07ad9d
+model_type: null
+name: model
+source_run_id: 343bf877170f45c1b1077a583405caaf
+status: 2
+status_message: null

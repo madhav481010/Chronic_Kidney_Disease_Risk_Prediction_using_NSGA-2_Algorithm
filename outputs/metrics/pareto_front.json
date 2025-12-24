@@ -1,0 +1,44 @@
+{
+    "RandomForest": {
+        "accuracy": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "latency_ms": 0.5928386341441761
+    },
+    "KNN": {
+        "accuracy": 0.9696969696969697,
+        "recall": 0.8888888888888888,
+        "f1_score": 0.9411764705882353,
+        "latency_ms": 0.15160531708688446
+    },
+    "SVM": {
+        "accuracy": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "latency_ms": 0.03021413629705256
+    },
+    "XGBoost": {
+        "accuracy": 0.9090909090909091,
+        "recall": 0.6666666666666666,
+        "f1_score": 0.8,
+        "latency_ms": 0.06062334234064276
+    },
+    "LogisticRegression": {
+        "accuracy": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "latency_ms": 0.0
+    },
+    "GradientBoosting": {
+        "accuracy": 0.9696969696969697,
+        "recall": 0.8888888888888888,
+        "f1_score": 0.9411764705882353,
+        "latency_ms": 0.02868970235188802
+    },
+    "DecisionTree": {
+        "accuracy": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "latency_ms": 0.0
+    }
+}

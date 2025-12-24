@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/208014517937476070/models/m-a8a754478c824e02866b0f12cd2681d3/artifacts
+creation_timestamp: 1766596148690
+experiment_id: '208014517937476070'
+last_updated_timestamp: 1766596155031
+model_id: m-a8a754478c824e02866b0f12cd2681d3
+model_type: null
+name: LogisticRegression
+source_run_id: e11fdcf6cd2444caa0a07077d6e37603
+status: 2
+status_message: null

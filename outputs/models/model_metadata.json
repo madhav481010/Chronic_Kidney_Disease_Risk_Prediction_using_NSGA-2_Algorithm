@@ -1,0 +1,34 @@
+{
+    "model_name": "RandomForest",
+    "timestamp": "2025-12-24T22:39:46.498003",
+    "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "train_time": 0.10550713539123535,
+        "inference_latency": 0.5928386341441761,
+        "train_accuracy": 1.0,
+        "overfitting_gap": 0.0,
+        "true_negatives": 24.0,
+        "false_positives": 0.0,
+        "false_negatives": 0.0,
+        "true_positives": 9.0
+    },
+    "config": {
+        "healthcare_weights": {
+            "accuracy": 0.1,
+            "precision": 0.25,
+            "recall": 0.2,
+            "f1_score": 0.25,
+            "auc": 0.2
+        },
+        "drift_detection": {
+            "psi_threshold": 0.2,
+            "ks_threshold": 0.12,
+            "entropy_threshold": 0.4,
+            "sliding_window_size": 100
+        }
+    }
+}

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/38c6c989bb8c437ea938ad674e01ba07/artifacts
+end_time: 1764777050570
+entry_point_name: ''
+experiment_id: '281340980693661127'
+lifecycle_stage: active
+run_id: 38c6c989bb8c437ea938ad674e01ba07
+run_name: best_model_StackingEnsemble
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764777045533
+status: 3
+tags: []
+user_id: hp1

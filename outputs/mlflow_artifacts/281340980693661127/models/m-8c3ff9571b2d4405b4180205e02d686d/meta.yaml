@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-8c3ff9571b2d4405b4180205e02d686d/artifacts
+creation_timestamp: 1764777926595
+experiment_id: '281340980693661127'
+last_updated_timestamp: 1764777933401
+model_id: m-8c3ff9571b2d4405b4180205e02d686d
+model_type: null
+name: DecisionTree
+source_run_id: 51afbcede47145a68a25133e9186f328
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/1707c4b893ec481dbae1a1afbdc8e028/artifacts
+end_time: 1764777952491
+entry_point_name: ''
+experiment_id: '281340980693661127'
+lifecycle_stage: active
+run_id: 1707c4b893ec481dbae1a1afbdc8e028
+run_name: train_StackingEnsemble
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764777947535
+status: 3
+tags: []
+user_id: hp1

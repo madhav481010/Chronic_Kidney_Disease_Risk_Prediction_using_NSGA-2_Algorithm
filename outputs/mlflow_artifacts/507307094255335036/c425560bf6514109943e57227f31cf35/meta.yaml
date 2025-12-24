@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/507307094255335036/c425560bf6514109943e57227f31cf35/artifacts
+end_time: 1766599252420
+entry_point_name: ''
+experiment_id: '507307094255335036'
+lifecycle_stage: active
+run_id: c425560bf6514109943e57227f31cf35
+run_name: Main_Pipeline_20251224_233014
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766599216900
+status: 3
+tags: []
+user_id: hp1

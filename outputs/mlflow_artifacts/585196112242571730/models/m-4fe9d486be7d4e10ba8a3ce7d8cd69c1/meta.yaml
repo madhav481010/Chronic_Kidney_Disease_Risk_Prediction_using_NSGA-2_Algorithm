@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/models/m-4fe9d486be7d4e10ba8a3ce7d8cd69c1/artifacts
+creation_timestamp: 1764927640740
+experiment_id: '585196112242571730'
+last_updated_timestamp: 1764927647177
+model_id: m-4fe9d486be7d4e10ba8a3ce7d8cd69c1
+model_type: null
+name: RandomForest
+source_run_id: d88db12c254b4501800fbcd6b7c40d61
+status: 2
+status_message: null

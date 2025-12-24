@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-4634226c90d8474aa2afb9110984d839/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-4634226c90d8474aa2afb9110984d839
+model_size_bytes: 9353445
+model_uuid: m-4634226c90d8474aa2afb9110984d839
+prompts: null
+run_id: 889ce204c7c94fff95584412c2a2fa9b
+utc_time_created: '2025-11-28 05:30:33.592683'

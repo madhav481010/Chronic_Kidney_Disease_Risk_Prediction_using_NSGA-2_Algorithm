@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/4bd78b2bbc4b4d9a85616a02a9b864b8/artifacts
+end_time: 1764782408322
+entry_point_name: ''
+experiment_id: '585196112242571730'
+lifecycle_stage: active
+run_id: 4bd78b2bbc4b4d9a85616a02a9b864b8
+run_name: train_DecisionTree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764782404510
+status: 3
+tags: []
+user_id: hp1

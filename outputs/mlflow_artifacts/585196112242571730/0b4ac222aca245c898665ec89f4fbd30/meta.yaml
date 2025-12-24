@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/0b4ac222aca245c898665ec89f4fbd30/artifacts
+end_time: 1766592921010
+entry_point_name: ''
+experiment_id: '585196112242571730'
+lifecycle_stage: active
+run_id: 0b4ac222aca245c898665ec89f4fbd30
+run_name: train_KNN
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766592912327
+status: 3
+tags: []
+user_id: hp1

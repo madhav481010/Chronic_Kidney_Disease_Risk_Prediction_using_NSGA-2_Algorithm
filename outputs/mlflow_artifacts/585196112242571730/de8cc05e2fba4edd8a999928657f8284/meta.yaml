@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/de8cc05e2fba4edd8a999928657f8284/artifacts
+end_time: 1764791822590
+entry_point_name: ''
+experiment_id: '585196112242571730'
+lifecycle_stage: active
+run_id: de8cc05e2fba4edd8a999928657f8284
+run_name: nsga2_optimization
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764791822493
+status: 3
+tags: []
+user_id: hp1

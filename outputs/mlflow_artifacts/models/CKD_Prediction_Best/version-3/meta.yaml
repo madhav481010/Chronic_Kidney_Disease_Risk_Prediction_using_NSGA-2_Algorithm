@@ -1,0 +1,15 @@
+creation_timestamp: 1764790594792
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1764790594792
+model_id: m-a2a3ec1833944f408a2a2c49abb2e2d6
+name: CKD_Prediction_Best
+run_id: 77ac38d25e5e4f7ab22df906e540f6b0
+run_link: null
+source: models:/m-a2a3ec1833944f408a2a2c49abb2e2d6
+status: READY
+status_message: null
+storage_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/models/m-a2a3ec1833944f408a2a2c49abb2e2d6/artifacts
+user_id: null
+version: 3

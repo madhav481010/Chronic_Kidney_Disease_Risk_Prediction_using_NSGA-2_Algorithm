@@ -1,0 +1,16 @@
+{
+    "normal_data": {
+        "hybrid_score": 0.0,
+        "drift_detected": false,
+        "psi": 0.05735721493000339,
+        "ks": 0.07544943482443484,
+        "entropy": 0.13702421566482495
+    },
+    "drifted_data": {
+        "hybrid_score": 1.0,
+        "drift_detected": true,
+        "psi": 1.368334051482098,
+        "ks": 0.4448803511303512,
+        "entropy": 0.4468818570894311
+    }
+}

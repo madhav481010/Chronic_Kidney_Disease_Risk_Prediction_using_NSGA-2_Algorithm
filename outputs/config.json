@@ -1,0 +1,86 @@
+{
+    "project_name": "CKD_Prediction_MLOps",
+    "timestamp": "2025-12-24T22:39:02.398513",
+    "output_paths": {
+        "base": "C:\\Users\\hp1\\PycharmProjects\\PythonProject1\\outputs",
+        "visualizations": "C:\\Users\\hp1\\PycharmProjects\\PythonProject1\\outputs\\visualizations",
+        "mlflow": "C:\\Users\\hp1\\PycharmProjects\\PythonProject1\\outputs\\mlflow_artifacts",
+        "models": "C:\\Users\\hp1\\PycharmProjects\\PythonProject1\\outputs\\models",
+        "metrics": "C:\\Users\\hp1\\PycharmProjects\\PythonProject1\\outputs\\metrics",
+        "logs": "C:\\Users\\hp1\\PycharmProjects\\PythonProject1\\outputs\\logs"
+    },
+    "data": {
+        "test_size": 0.3,
+        "random_seed": 42,
+        "stratify": true
+    },
+    "preprocessing": {
+        "imputation_k": 3,
+        "outlier_threshold": 3.0,
+        "physiologically_valid_ranges": {
+            "age": [
+                1,
+                100
+            ],
+            "bp": [
+                60,
+                200
+            ],
+            "bgr": [
+                50,
+                500
+            ],
+            "bu": [
+                1,
+                200
+            ],
+            "sc": [
+                0.1,
+                15
+            ],
+            "sod": [
+                110,
+                160
+            ],
+            "pot": [
+                2,
+                8
+            ],
+            "hemo": [
+                3,
+                20
+            ],
+            "pcv": [
+                10,
+                70
+            ],
+            "wc": [
+                2000,
+                30000
+            ],
+            "rc": [
+                2,
+                8
+            ]
+        }
+    },
+    "nsga2": {
+        "population_size": 30,
+        "generations": 20,
+        "crossover_prob": 0.7,
+        "mutation_prob": 0.15
+    },
+    "healthcare_weights": {
+        "accuracy": 0.1,
+        "precision": 0.25,
+        "recall": 0.2,
+        "f1_score": 0.25,
+        "auc": 0.2
+    },
+    "drift_detection": {
+        "psi_threshold": 0.2,
+        "ks_threshold": 0.12,
+        "entropy_threshold": 0.4,
+        "sliding_window_size": 100
+    }
+}

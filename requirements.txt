@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+seaborn
+plotly
+mlflow
+deap
+scipy
+imbalanced-learn
+tqdm
+joblib
+requests
+Flask
+kagglehub==0.2.0

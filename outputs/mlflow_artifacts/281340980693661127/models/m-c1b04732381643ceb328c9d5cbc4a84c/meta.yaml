@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-c1b04732381643ceb328c9d5cbc4a84c/artifacts
+creation_timestamp: 1764777428420
+experiment_id: '281340980693661127'
+last_updated_timestamp: 1764777433269
+model_id: m-c1b04732381643ceb328c9d5cbc4a84c
+model_type: null
+name: StackingEnsemble
+source_run_id: 250fb7e7770647bc9e5a7d116c20e82e
+status: 2
+status_message: null

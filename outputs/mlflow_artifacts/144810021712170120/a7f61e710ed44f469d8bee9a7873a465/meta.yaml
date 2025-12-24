@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/144810021712170120/a7f61e710ed44f469d8bee9a7873a465/artifacts
+end_time: 1766602948587
+entry_point_name: ''
+experiment_id: '144810021712170120'
+lifecycle_stage: active
+run_id: a7f61e710ed44f469d8bee9a7873a465
+run_name: VotingEnsemble
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766602944202
+status: 3
+tags: []
+user_id: hp1

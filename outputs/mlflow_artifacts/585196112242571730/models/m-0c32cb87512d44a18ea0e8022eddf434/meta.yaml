@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/models/m-0c32cb87512d44a18ea0e8022eddf434/artifacts
+creation_timestamp: 1764784421007
+experiment_id: '585196112242571730'
+last_updated_timestamp: 1764784424821
+model_id: m-0c32cb87512d44a18ea0e8022eddf434
+model_type: null
+name: SVM
+source_run_id: 3e7c4a132cb243f49bcb6310e24a0c48
+status: 2
+status_message: null

@@ -1,0 +1,55 @@
+Here are all the important terminal commands you’ve needed/used for this project, grouped by purpose.
+
+Use your project root as:
+C:\Users\hp1\PycharmProjects\PythonProject1
+
+1) Environment setup
+- Create and activate venv (if not already done):
+  - python -m venv .venv
+  - .venv\Scripts\activate
+
+- Install dependencies:
+  - pip install -r requirements.txt
+
+- Extra packages for MLflow UI:
+  - pip install uvicorn
+  - pip install fastapi
+
+2) Main pipeline and phases
+- Run full MLOps pipeline (all phases):
+  - python main.py
+
+3) Drift detection on new data
+- Place new CSV as: data\new_batch_to_check.csv
+- Run drift detection script:
+  - python detect_drift_on_new.py data/new_incoming_batch.csv
+
+4) Flask web app for user predictions
+- Start Flask app (port 5001):
+  - python app.py
+- Then open in browser:
+  - http://127.0.0.1:5001/
+
+5) MLflow tracking UI
+- Start MLflow UI with correct backend store:
+  - mlflow ui --backend-store-uri "file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts" --port 5000
+- Open in browser:
+  - http://localhost:5000/
+
+6) Helpful Windows file commands (optional)
+- Delete locked metrics file if needed:
+  - del outputs\metrics\model_comparison.csv
+
+7) Typical order of running everything
+- Activate venv:
+  - .venv\Scripts\activate
+- Run pipeline once to generate artifacts and baseline:
+  - python main.py
+- Start MLflow UI (in a new terminal):
+  - mlflow ui --backend-store-uri "file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts" --port 5000
+- Start Flask app (in another terminal):
+  - python app.py
+- For any new data batch drift check:
+  - python detect_drift_on_new.py data/new_batch_to_check.csv
+
+start C:\Users\hp1\PycharmProjects\PythonProject1\outputs\visualizations\05_monitoring_dashboard.html

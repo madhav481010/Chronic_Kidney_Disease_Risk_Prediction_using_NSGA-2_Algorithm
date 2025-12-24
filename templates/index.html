@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CKD Precision Diagnostics | AI Command Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Body uses Inter for readability, Titles use Geist Mono for technical feel */
+        body { 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            background-color: #0f172a; 
+            color: #f1f5f9; 
+            letter-spacing: -0.01em;
+        }
+
+        h1, h2, button, label, .tracking-widest { 
+            font-family: 'Geist Mono', monospace; 
+        }
+
+        .panel { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+
+        .input-field {
+            background: #1e293b; border: 1px solid #334155; color: #f1f5f9;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 0.95rem;
+        }
+        .input-field:focus {
+            border-color: #6366f1; box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2); transform: translateY(-1px);
+        }
+
+        #prob-circle { transition: stroke-dashoffset 1.5s ease-out, stroke 0.5s ease; }
+
+        @keyframes pulse-neon {
+            0%, 100% { box-shadow: 0 0 20px rgba(99, 102, 241, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(99, 102, 241, 0.6); }
+        }
+        .neon-btn { animation: pulse-neon 3s infinite; }
+    </style>
+</head>
+<body class="antialiased py-12 px-4">
+
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <div class="inline-flex items-center justify-center w-20 h-20 bg-indigo-600 text-white rounded-3xl shadow-[0_0_50px_rgba(99,102,241,0.4)] mb-8">
+                <i data-lucide="shield-check" class="w-10 h-10"></i>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black text-white tracking-tighter mb-4">Precision CKD Analytics</h1>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto font-light leading-relaxed">
+                Secure clinical portal for multi-objective kidney risk assessment.
+            </p>
+        </div>
+
+        <div class="panel shadow-2xl rounded-[2.5rem] overflow-hidden">
+            <form id="predictionForm" class="p-10 lg:p-16">
+
+                <div class="mb-16">
+                    <div class="flex items-center space-x-4 mb-10 border-b border-slate-700/50 pb-6">
+                        <div class="p-2 bg-indigo-500/10 rounded-lg">
+                            <i data-lucide="activity" class="w-6 h-6 text-indigo-400"></i>
+                        </div>
+                        <h2 class="text-sm font-bold text-indigo-100 tracking-[0.25em] uppercase">Vital Bio-Markers</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {% set numeric_fields = ["age","bp","bgr","bu","sc","sod","pot","hemo","pcv","wc","rc"] %}
+                        {% for feature, label in feature_items %}
+                            {% if feature in numeric_fields %}
+                            <div class="space-y-2">
+                                <div class="flex justify-between items-center">
+                                    <label class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">{{ label }}</label>
+                                    <span class="text-[9px] text-indigo-400 font-bold bg-indigo-400/10 px-2 py-0.5 rounded italic">
+                                        {{ valid_ranges[feature][0] }}-{{ valid_ranges[feature][1] }}
+                                    </span>
+                                </div>
+                                <input type="number" step="any" name="{{ feature }}" id="{{ feature }}" required
+                                       min="{{ valid_ranges[feature][0] }}" max="{{ valid_ranges[feature][1] }}"
+                                       class="w-full p-4 input-field rounded-2xl outline-none"
+                                       placeholder="0.00">
+                                <p id="error-{{ feature }}" class="text-[10px] text-rose-500 font-bold hidden"></p>
+                            </div>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="mb-16">
+                    <div class="flex items-center space-x-4 mb-10 border-b border-slate-700/50 pb-6">
+                        <div class="p-2 bg-emerald-500/10 rounded-lg">
+                            <i data-lucide="stethoscope" class="w-6 h-6 text-emerald-400"></i>
+                        </div>
+                        <h2 class="text-sm font-bold text-emerald-100 tracking-[0.25em] uppercase">Diagnostic Observations</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {% for feature, label in feature_items %}
+                            {% if feature not in numeric_fields %}
+                            <div class="space-y-2 relative">
+                                <label class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">{{ label }}</label>
+                                <select name="{{ feature }}" id="{{ feature }}" required
+                                        class="w-full p-4 input-field rounded-2xl outline-none appearance-none cursor-pointer">
+                                    <option value="" class="bg-slate-900">Select Option</option>
+                                    {% if feature in ["rbc", "pc"] %}
+                                        <option value="normal" class="bg-slate-900">Normal</option>
+                                        <option value="abnormal" class="bg-slate-900">Abnormal</option>
+                                    {% elif feature in ["pcc", "ba"] %}
+                                        <option value="present" class="bg-slate-900">Present</option>
+                                        <option value="notpresent" class="bg-slate-900">Not Present</option>
+                                    {% elif feature in ["htn","dm","cad","pe","ane"] %}
+                                        <option value="yes" class="bg-slate-900">Yes</option>
+                                        <option value="no" class="bg-slate-900">No</option>
+                                    {% elif feature == "appet" %}
+                                        <option value="good" class="bg-slate-900">Good</option>
+                                        <option value="poor" class="bg-slate-900">Poor</option>
+                                    {% endif %}
+                                </select>
+                                <div class="absolute right-4 bottom-4 pointer-events-none text-slate-500">
+                                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                                </div>
+                            </div>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn"
+                        class="w-full neon-btn bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-6 rounded-3xl transition-all transform hover:-translate-y-1 flex items-center justify-center space-x-4 uppercase tracking-[0.3em] text-xs">
+                    <i data-lucide="cpu" class="w-6 h-6"></i>
+                    <span>Execute AI Diagnosis</span>
+                </button>
+            </form>
+
+            <div id="resultCard" class="hidden border-t border-slate-700/50 bg-slate-900/50 p-12 lg:p-20">
+                <div class="flex flex-col lg:flex-row items-center justify-center lg:space-x-24 space-y-12 lg:space-y-0">
+
+                    <div class="relative w-64 h-64">
+                        <svg class="w-full h-full -rotate-90">
+                            <circle cx="128" cy="128" r="115" stroke="#1e293b" stroke-width="16" fill="transparent" />
+                            <circle id="prob-circle" cx="128" cy="128" r="115" stroke="#6366f1" stroke-width="20" fill="transparent"
+                                    stroke-dasharray="722.5" stroke-dashoffset="722.5" stroke-linecap="round" />
+                        </svg>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center">
+                            <span id="probPercent" class="text-6xl font-black text-white tracking-tighter">0%</span>
+                            <span class="text-[10px] uppercase font-bold text-slate-500 tracking-[0.4em] mt-2">Probability</span>
+                        </div>
+                    </div>
+
+                    <div class="max-w-md text-center lg:text-left">
+                        <div id="statusBadge" class="inline-block px-6 py-2 rounded-full text-[10px] font-black uppercase tracking-[0.25em] mb-6"></div>
+                        <h3 id="statusTitle" class="text-4xl font-black text-white mb-4 tracking-tight"></h3>
+                        <p id="statusDesc" class="text-slate-400 leading-relaxed font-light mb-8 text-lg"></p>
+
+                        <div class="flex items-center justify-center lg:justify-start space-x-6">
+                            <div class="text-center p-5 bg-slate-800 rounded-2xl border border-slate-700 w-32">
+                                <p class="text-[9px] text-slate-500 font-bold uppercase tracking-widest mb-1">Inference</p>
+                                <p id="finalDecision" class="font-black text-xl tracking-widest"></p>
+                            </div>
+                            <button onclick="window.print()" class="p-5 bg-slate-800 rounded-2xl border border-slate-700 hover:bg-slate-700 transition-colors">
+                                <i data-lucide="printer" class="w-6 h-6 text-slate-300"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+        const form = document.getElementById('predictionForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const resultCard = document.getElementById('resultCard');
+        const circle = document.getElementById('prob-circle');
+        const percent = document.getElementById('probPercent');
+        const badge = document.getElementById('statusBadge');
+        const title = document.getElementById('statusTitle');
+        const desc = document.getElementById('statusDesc');
+        const decision = document.getElementById('finalDecision');
+
+        form.onsubmit = async (e) => {
+            e.preventDefault();
+            document.querySelectorAll('[id^="error-"]').forEach(el => el.classList.add('hidden'));
+
+            submitBtn.disabled = true;
+            const originalContent = submitBtn.innerHTML;
+            submitBtn.innerHTML = `<i data-lucide="loader" class="w-6 h-6 animate-spin"></i><span>Synthesizing Data...</span>`;
+            lucide.createIcons();
+
+            try {
+                const response = await fetch('/predict', { method: 'POST', body: new FormData(form) });
+                const data = await response.json();
+
+                if (!response.ok) {
+                    if (data.field) {
+                        const errEl = document.getElementById(`error-${data.field}`);
+                        errEl.innerText = data.error;
+                        errEl.classList.remove('hidden');
+                        document.getElementById(data.field).focus();
+                    } else { alert(data.error); }
+                    throw new Error(data.error);
+                }
+
+                resultCard.classList.remove('hidden');
+
+                const prob = data.probability;
+                percent.innerText = `${Math.round(prob * 100)}%`;
+
+                circle.style.strokeDashoffset = 722.5 - (722.5 * prob);
+
+                if (data.prediction === 1) {
+                    circle.style.stroke = "#f43f5e"; 
+                    badge.className = "inline-block px-6 py-2 rounded-full text-[10px] font-black bg-rose-500/10 text-rose-500 border border-rose-500/20";
+                    badge.innerText = "CRITICAL RISK";
+                    title.innerText = "High-Confidence CKD Pattern";
+                    desc.innerText = "The diagnostic engine identified severe renal bio-marker anomalies. Immediate nephrology referral and confirmatory lab work are prioritized.";
+                    decision.innerText = "POSITIVE";
+                    decision.style.color = "#f43f5e";
+                } else {
+                    circle.style.stroke = "#10b981"; 
+                    badge.className = "inline-block px-6 py-2 rounded-full text-[10px] font-black bg-emerald-500/10 text-emerald-500 border border-emerald-500/20";
+                    badge.innerText = "STABLE STATUS";
+                    title.innerText = "Renal Function Normal";
+                    desc.innerText = "Analyzed physiological vectors are within safe operational limits. Standard annual screening is recommended to maintain baseline health.";
+                    decision.innerText = "NEGATIVE";
+                    decision.style.color = "#10b981";
+                }
+
+                resultCard.scrollIntoView({ behavior: 'smooth' });
+
+            } catch (err) { console.error(err); }
+            finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalContent;
+                lucide.createIcons();
+            }
+        };
+    </script>
+</body>
+</html>

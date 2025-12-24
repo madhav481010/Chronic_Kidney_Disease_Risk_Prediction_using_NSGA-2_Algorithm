@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/a6ffb3e2e7dd413da5eb52837183b29a/artifacts
+end_time: 1764310981664
+entry_point_name: ''
+experiment_id: '281340980693661127'
+lifecycle_stage: active
+run_id: a6ffb3e2e7dd413da5eb52837183b29a
+run_name: train_SVM
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764310978571
+status: 3
+tags: []
+user_id: hp1

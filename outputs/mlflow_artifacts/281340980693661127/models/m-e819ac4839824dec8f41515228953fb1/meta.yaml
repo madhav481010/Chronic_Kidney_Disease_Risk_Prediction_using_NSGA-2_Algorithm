@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-e819ac4839824dec8f41515228953fb1/artifacts
+creation_timestamp: 1764190508744
+experiment_id: '281340980693661127'
+last_updated_timestamp: 1764190512346
+model_id: m-e819ac4839824dec8f41515228953fb1
+model_type: null
+name: GradientBoosting
+source_run_id: 8e6f86db268a440ca7bbf7127629e958
+status: 2
+status_message: null

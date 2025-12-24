@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-aa6d41a809024560aa48eb5a2e840bad/artifacts
+creation_timestamp: 1764229685636
+experiment_id: '281340980693661127'
+last_updated_timestamp: 1764229689271
+model_id: m-aa6d41a809024560aa48eb5a2e840bad
+model_type: null
+name: XGBoost
+source_run_id: 3ab3b5a1b6b5416cb22f7b40614e35ad
+status: 2
+status_message: null

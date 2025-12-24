@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/507307094255335036/684e560203ac489696fff1972f0b5eec/artifacts
+end_time: 1766599223453
+entry_point_name: ''
+experiment_id: '507307094255335036'
+lifecycle_stage: active
+run_id: 684e560203ac489696fff1972f0b5eec
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766599216945
+status: 3
+tags: []
+user_id: hp1

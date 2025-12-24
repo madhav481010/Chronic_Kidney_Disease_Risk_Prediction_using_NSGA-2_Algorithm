@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/585196112242571730/2535b7e09c52408b8561dc9c4531866c/artifacts
+end_time: 1764791822464
+entry_point_name: ''
+experiment_id: '585196112242571730'
+lifecycle_stage: active
+run_id: 2535b7e09c52408b8561dc9c4531866c
+run_name: train_GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764791817867
+status: 3
+tags: []
+user_id: hp1

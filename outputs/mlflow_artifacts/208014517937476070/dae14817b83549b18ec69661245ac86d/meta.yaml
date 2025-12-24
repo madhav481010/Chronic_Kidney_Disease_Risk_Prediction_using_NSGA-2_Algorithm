@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/208014517937476070/dae14817b83549b18ec69661245ac86d/artifacts
+end_time: 1766596148526
+entry_point_name: ''
+experiment_id: '208014517937476070'
+lifecycle_stage: active
+run_id: dae14817b83549b18ec69661245ac86d
+run_name: preprocessing
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766596148449
+status: 3
+tags: []
+user_id: hp1

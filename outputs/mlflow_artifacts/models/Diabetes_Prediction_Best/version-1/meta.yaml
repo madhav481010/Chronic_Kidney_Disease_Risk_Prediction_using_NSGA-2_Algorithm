@@ -1,0 +1,15 @@
+creation_timestamp: 1764190181487
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1764190181487
+model_id: m-6ff3a5e3adf54c1b83b4f16da67f453e
+name: Diabetes_Prediction_Best
+run_id: 5fcc42ace0054fc0b02c0c63ee24ed56
+run_link: null
+source: models:/m-6ff3a5e3adf54c1b83b4f16da67f453e
+status: READY
+status_message: null
+storage_location: file:///C:/Users/hp1/PycharmProjects/PythonProject1/outputs/mlflow_artifacts/281340980693661127/models/m-6ff3a5e3adf54c1b83b4f16da67f453e/artifacts
+user_id: null
+version: 1
